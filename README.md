@@ -92,18 +92,6 @@ mean, var = fit.predict()      # (N, D) posterior predictive moments
 
 ---
 
-## Citation
-
-If you use `glmm` in your research, please cite:
-
-```bibtex
-@article{de2026glmm,
-  title   = {Scalable Variational Inference for Multivariate Generalized Linear Mixed Models},
-  author  = {De, Ananyapam and Hilger, Amelie and Papadopoulos, Nicolaos and S{\"a}fken, Benjamin and S{\"o}ding, Johannes},
-  year    = {2026}
-}
-```
-
 ## License
 
 MIT License — see [LICENSE](LICENSE).
