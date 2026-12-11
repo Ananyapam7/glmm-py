@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glmm"
+version = "0.1.0"
+description = "Scalable Gaussian-surrogate variational inference for multivariate generalized linear mixed models."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Ananyapam De", email = "ananyapam7@gmail.com"},
+    {name = "Amelie Hilger"},
+    {name = "Nicolaos Papadopoulos"},
+    {name = "Benjamin Säfken"},
+    {name = "Johannes Söding"},
+]
+keywords = [
+    "glmm",
+    "gllvm",
+    "variational-inference",
+    "latent-gaussian-models",
+    "poisson-log-normal",
+    "multivariate-statistics",
+    "pytorch",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "matplotlib>=3.7",
+    "numpy>=1.24",
+    "pandas>=1.5",
+    "torch>=2.0",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+single-cell = [
+    "anndata>=0.9",
+    "leidenalg>=0.10",
+    "plotly>=5.0",
+    "python-igraph>=0.10",
+    "scanpy>=1.9",
+    "scipy>=1.10",
+]
+dev = [
+    "build>=1.2",
+    "pytest>=7.4",
+    "twine>=5.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Ananyapam7/glmm-py"
+Repository = "https://github.com/Ananyapam7/glmm-py"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["glmm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
